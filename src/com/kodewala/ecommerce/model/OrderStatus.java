@@ -1,5 +1,5 @@
 package com.kodewala.ecommerce.model;
 
-public class OrderStatus {
-
+public enum OrderStatus {
+    PLACED, CONFIRMED, SHIPPED, DELIVERED, CANCELLED
 }
