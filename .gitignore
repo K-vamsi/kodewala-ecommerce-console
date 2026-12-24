@@ -1,0 +1,13 @@
+
+.metadata/
+
+bin/
+
+target/
+
+*.class
+
+*.log
+
+.DS_Store
+
